@@ -1,0 +1,15 @@
+* {
+  /* *：通配符 */
+  /* .：类选择器 */
+  /* #：id选择器 */
+  box-sizing: border-box;
+  /* box-sizing定义了元素宽高的计算方式，content-box不包含padding和margin,border-box反之 */
+}
+
+html {
+  height: 100vh;
+}
+
+body {
+  height: calc(100% - 16px);
+}
